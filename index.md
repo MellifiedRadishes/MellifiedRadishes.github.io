@@ -75,9 +75,9 @@
                                          <br><br>
                                          Players battle each-other and land grab for their opposing teams, all while avoiding periodic weather events.
                                          <br><br>
-                                         Come see us at <a href="https://www.ggdevexpo.org/">GGX 2026</a>!
+                                         Wishlist on <a href="https://store.steampowered.com/app/4694720/Sleighers/">Steam</a>!
                                          <br><br>
-                                         As seen at DreamHack Atlanta 2025, WreckCon 2026, FWA 2026, and SFGE 2026!
+                                         As seen at DreamHack Atlanta 2025, WreckCon 2026, FWA 2026, SFGE 2026, and GGX 2026!
                                     </div>
                                     <div class="CellSkillsBody">
                                         <h4 class="CellSkill">
